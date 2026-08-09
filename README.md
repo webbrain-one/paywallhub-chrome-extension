@@ -1,3 +1,5 @@
+
+
 [Website repo](https://github.com/Angeloyo/PaywallHub) - [Firefox addon repo](https://github.com/Angeloyo/paywallhub-firefox-addon)
 
 # PaywallHub Chrome Extension
@@ -13,7 +15,7 @@ This repository is provided for educational purposes only. The use of this exten
 ## How to install manually
 
 1. Open the Google Chrome browser on your computer.
-2. Download latest .zip release from https://github.com/Angeloyo/paywallhub-chrome-extension/releases/latest
+2. Download the latest `.zip` release from https://github.com/Angeloyo/paywallhub-chrome-extension/releases/latest and extract it.
 3. Click on the three vertical dots in the upper-right corner of the browser, then select 'More tools' and then 'Extensions'.
 4. In the new tab that opens, you'll see a switch in the upper-right corner labeled 'Developer mode'. Turn this on.
 5. Once 'Developer mode' is enabled, new options will appear. Click on 'Load unpacked'.
